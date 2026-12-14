@@ -134,10 +134,4 @@ The overall skipped rate was approximately **5.25%**. Monitoring skipped tracks 
 
 ## 📌 Conclusion
 
-This project provides an analytical view of Spotify listening behaviour across music content, platforms, and listening times.
-
-The findings highlight changes in listening activity over time, the popularity of particular artists and albums, the dominance of Android as a listening platform, and differences in listening activity throughout the day.
-
-By translating these patterns into business implications, the analysis demonstrates how data analytics can support content performance evaluation, platform analysis, listener engagement monitoring, and a deeper understanding of music consumption behaviour.
-
 **Business Questions → Data Analysis → Listening Insights → Business Implications**
